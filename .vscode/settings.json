@@ -2,9 +2,10 @@
     "files.associations": {
         "iostream": "cpp"
     },
-    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.typeCheckingMode": "standard",
     "rust-analyzer.linkedProjects": [
         "AOC2026/day06/part1.rs",
         "AOC2026/day06/part2.rs"
-    ]
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
 }
